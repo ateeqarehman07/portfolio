@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="ph2Title ph2Desc">
+  <title id="ph2Title">Project image placeholder</title>
+  <desc id="ph2Desc">Abstract editorial illustration of a writing desk. Replace this file with a project image later.</desc>
+  <rect width="800" height="500" fill="#E4DCD0"/>
+  <rect x="40" y="40" width="720" height="420" fill="none" stroke="#C4B7A4" stroke-width="1"/>
+  <rect x="230" y="130" width="340" height="220" fill="#F6F1E8" stroke="#8A7560" stroke-width="1" opacity="0.9"/>
+  <line x1="260" y1="175" x2="540" y2="175" stroke="#6E7F6B" stroke-width="1.4" opacity="0.55"/>
+  <line x1="260" y1="205" x2="510" y2="205" stroke="#6E7F6B" stroke-width="1.2" opacity="0.4"/>
+  <line x1="260" y1="235" x2="525" y2="235" stroke="#6E7F6B" stroke-width="1.2" opacity="0.4"/>
+  <line x1="260" y1="265" x2="480" y2="265" stroke="#6E7F6B" stroke-width="1.2" opacity="0.3"/>
+  <circle cx="560" cy="310" r="18" fill="none" stroke="#8A7560" stroke-width="1.2" opacity="0.5"/>
+  <text x="400" y="455" text-anchor="middle" font-family="Georgia, serif" font-size="14" letter-spacing="3" fill="#8A7560">IMAGE FORTHCOMING</text>
+</svg>

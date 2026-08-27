@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Ateeqa Rehman — researcher, educationist, and content writer.">
+  <title>Ateeqa Rehman — Researcher, Educationist, Content Writer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="logo" href="#home" aria-label="Ateeqa Rehman, home">
+        <img src="assets/logo.svg" alt="" width="40" height="40">
+        <span>Ateeqa Rehman</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Open menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul class="nav-list" id="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-name">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Portfolio</p>
+          <h1 id="hero-name">Ateeqa Rehman</h1>
+          <p class="hero-title">Researcher, Educationist, Content Writer</p>
+        </div>
+        <div class="hero-aside">
+          <blockquote class="hero-tagline">
+            <p>Turning Ideas into Knowledge and Knowledge into Meaningful Content</p>
+          </blockquote>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View My Work</a>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <header class="section-intro">
+          <p class="section-index">01</p>
+          <h2 id="about-heading">About Me</h2>
+        </header>
+        <div class="about-body">
+          <p class="about-lead">
+            I am a researcher and educationist who loves creating meaningful, clear and interesting content for readers. My work brings education, writing, research and editing together in a best way possible.
+          </p>
+          <ul class="about-focus">
+            <li>Research</li>
+            <li>Education</li>
+            <li>Writing</li>
+            <li>Editing</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <header class="section-intro section-intro--wide">
+          <p class="section-index">02</p>
+          <h2 id="skills-heading">Skills</h2>
+          <p class="section-note">Practices that shape the work — presented without invented ratings.</p>
+        </header>
+
+        <ul class="skill-list">
+          <li>
+            <article class="skill-card">
+              <p class="skill-number">01</p>
+              <h3>Typing</h3>
+              <p>Accurate, steady keyboard work in support of writing, editing, and transcription.</p>
+            </article>
+          </li>
+          <li>
+            <article class="skill-card">
+              <p class="skill-number">02</p>
+              <h3>Content Writing</h3>
+              <p>Clear, considered writing for educational and general audiences.</p>
+            </article>
+          </li>
+          <li>
+            <article class="skill-card">
+              <p class="skill-number">03</p>
+              <h3>Editing</h3>
+              <p>Refining language, structure, and tone so ideas read with ease and care.</p>
+            </article>
+          </li>
+          <li>
+            <article class="skill-card">
+              <p class="skill-number">04</p>
+              <h3>Video Making</h3>
+              <p>Planning and producing video that carries a message with clarity.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="projects" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <header class="section-intro section-intro--wide">
+          <p class="section-index">03</p>
+          <h2 id="projects-heading">Projects</h2>
+          <p class="section-note">Selected work in education, research, and writing.</p>
+        </header>
+
+        <div class="project-filters" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="research" aria-pressed="false">Research</button>
+          <button type="button" class="filter-btn" data-filter="education" aria-pressed="false">Education</button>
+          <button type="button" class="filter-btn" data-filter="writing" aria-pressed="false">Writing</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="education">
+            <figure class="project-media">
+              <img src="assets/educational-knowledge-hub.png" alt="Homepage of Educational Knowledge Hub, with the heading Explore. Learn. Grow. and a book illustration." width="800" height="500">
+            </figure>
+            <div class="project-body">
+              <p class="project-label">Education</p>
+              <h3>Educational Knowledge Hub</h3>
+              <p>A calm and responsive educational knowledge platform featuring educational articles, learning resources, category filtering, a featured article modal, and newsletter validation using HTML, CSS, and Vanilla JavaScript.</p>
+              <div class="project-actions">
+                <a class="btn btn-primary" href="https://educational-pearl.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a class="btn btn-secondary" href="https://github.com/ateeqarehman07/educational" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="research">
+            <figure class="project-media">
+              <img src="assets/research-article-showcase.png" alt="Homepage of Research Article Showcase, with the heading Exploring Ideas That Shape Understanding." width="800" height="500">
+            </figure>
+            <div class="project-body">
+              <p class="project-label">Research</p>
+              <h3>Research Article Showcase</h3>
+              <p>A research-focused editorial website presenting educational research, thoughtful analysis, research topics, filtering, and an interactive article experience using HTML, CSS, and Vanilla JavaScript.</p>
+              <div class="project-actions">
+                <a class="btn btn-primary" href="https://research-showcase-ruddy.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a class="btn btn-secondary" href="https://github.com/ateeqarehman07/research-showcase" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="writing">
+            <figure class="project-media">
+              <img src="assets/content-writing-magazine.png" alt="Homepage of Content Writing Magazine, with the heading Stories That Turn Thoughts Into Meaning." width="800" height="500">
+            </figure>
+            <div class="project-body">
+              <p class="project-label">Writing</p>
+              <h3>Content Writing Magazine</h3>
+              <p>A modern editorial magazine website showcasing thoughtful writing, stories, editing, education, and personal growth content with category filtering and interactive reading features.</p>
+              <div class="project-actions">
+                <a class="btn btn-primary" href="https://content-magazine.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a class="btn btn-secondary" href="https://github.com/ateeqarehman07/content-magazine" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <header class="section-intro">
+          <p class="section-index">04</p>
+          <h2 id="contact-heading">Contact</h2>
+          <p class="contact-intro">For collaborations, editorial work, or a quiet conversation about a project, you are welcome to write.</p>
+
+          <address class="contact-details">
+            <p>
+              <span class="contact-label">Email</span>
+              <a href="mailto:ateeqarehman07@gmail.com">ateeqarehman07@gmail.com</a>
+            </p>
+            <p>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/ateeqa-rehman" target="_blank" rel="noopener noreferrer">linkedin.com/in/ateeqa-rehman</a>
+            </p>
+            <p>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/ateeqarehman07" target="_blank" rel="noopener noreferrer">github.com/ateeqarehman07</a>
+            </p>
+            <p>
+              <span class="contact-label">WhatsApp</span>
+              <a href="https://wa.me/923017037655">03017037655</a>
+            </p>
+          </address>
+
+          <ul class="social-links" aria-label="Social profiles">
+            <li><a href="mailto:ateeqarehman07@gmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/ateeqa-rehman" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/ateeqarehman07" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://wa.me/923017037655">WhatsApp</a></li>
+          </ul>
+        </header>
+
+        <form class="contact-form" id="contact-form" action="#" method="post" novalidate>
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+            <p class="field-error" id="name-error" role="alert"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <p class="field-error" id="email-error" role="alert"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+            <p class="field-error" id="message-error" role="alert"></p>
+          </div>
+
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name">Ateeqa Rehman</p>
+      <ul class="social-links" aria-label="Footer social links">
+        <li><a href="mailto:ateeqarehman07@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/ateeqa-rehman" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/ateeqarehman07" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://wa.me/923017037655">WhatsApp</a></li>
+      </ul>
+      <p class="footer-copy">&copy; 2026 Ateeqa Rehman. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
